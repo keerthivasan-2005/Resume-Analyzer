@@ -1,0 +1,14 @@
+Python
+Java
+SQL
+Excel
+Power BI
+Machine Learning
+Data Analysis
+Pandas
+NumPy
+Git
+GitHub
+HTML
+CSS
+JavaScript

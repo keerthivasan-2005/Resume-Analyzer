@@ -216,3 +216,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SkillBridge project-specific exclusions
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python virtual environment
+venv/
+.venv/
+
+# Uploaded resumes (user data)
+resumes/uploaded/
+
+
+# Private user data
+resumes/
+
